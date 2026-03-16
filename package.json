@@ -1,0 +1,20 @@
+{
+  "name": "js-bot",
+  "version": "1.0.0",
+  "description": "SMS chatbot for J&S Autohaus using Twilio, Claude, and Airtable.",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "node-fetch": "^2.7.0",
+    "twilio": "^5.4.4"
+  }
+}
